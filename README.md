@@ -3,6 +3,8 @@
 Open-source templates and checks for making pages easier for AI search
 systems to crawl, understand, and cite.
 
+![AI Search Readiness Kit CLI demo](assets/demo-terminal.svg)
+
 [Run the free hosted audit](https://aeocheck.xyz/tools/aeo-checker)
 or preview the [$19 Fix Pack](https://aeocheck.xyz/sample-aeo-report).
 
