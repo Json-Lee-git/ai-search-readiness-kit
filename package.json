@@ -1,0 +1,35 @@
+{
+  "name": "ai-search-readiness-kit",
+  "version": "0.1.0",
+  "description": "Open-source templates and checks for AI search readiness, AEO, GEO, LLMs.txt, robots.txt, and schema.",
+  "type": "module",
+  "bin": {
+    "ai-search-readiness-kit": "./bin/check.js"
+  },
+  "scripts": {
+    "check:url": "node bin/check.js"
+  },
+  "keywords": [
+    "ai-search",
+    "aeo",
+    "geo",
+    "llms-txt",
+    "seo",
+    "schema",
+    "chatgpt",
+    "ai-overviews"
+  ],
+  "author": "AEOCHECK",
+  "license": "MIT",
+  "homepage": "https://aeocheck.xyz",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Json-Lee-git/ai-search-readiness-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Json-Lee-git/ai-search-readiness-kit/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

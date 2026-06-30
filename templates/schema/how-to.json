@@ -1,0 +1,23 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to prepare a page for AI search",
+  "description": "A practical checklist for improving AI search readiness.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "name": "Confirm crawlability",
+      "text": "Make sure the page returns HTTP 200 and is not blocked by robots."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Add direct answers",
+      "text": "Use clear headings and short answer paragraphs for key questions."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Add structured data",
+      "text": "Use JSON-LD schema that matches the page type."
+    }
+  ]
+}

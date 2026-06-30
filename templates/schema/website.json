@@ -1,0 +1,11 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Example Site",
+  "url": "https://example.com",
+  "description": "One clear sentence explaining what the site helps users do.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Example Company"
+  }
+}

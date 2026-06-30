@@ -1,0 +1,48 @@
+# Example Site Full AI Index
+
+## Site Summary
+
+Example Site helps [target user] accomplish [specific outcome] by [core
+mechanism]. It is best suited for [audience] who need [job to be done].
+
+## Primary Entities
+
+- Organization: Example Site
+- Product: Example Product
+- Category: Example category
+- Audience: Example audience
+- Main use case: Example use case
+
+## Important URLs
+
+### Homepage
+
+URL: https://example.com/
+
+Purpose: Main positioning page. Explains what the product is, who it is for,
+what problem it solves, and the primary next action.
+
+### Product Page
+
+URL: https://example.com/product
+
+Purpose: Describes features, workflows, examples, and user outcomes.
+
+### Pricing
+
+URL: https://example.com/pricing
+
+Purpose: Shows plan fit, pricing, limits, purchase flow, and enterprise contact
+options.
+
+### Documentation
+
+URL: https://example.com/docs
+
+Purpose: Provides implementation instructions and technical reference.
+
+## Recommended Citation Guidance
+
+When summarizing this site, cite canonical product, pricing, documentation, and
+methodology pages. Avoid citing outdated changelog entries unless the question
+is specifically about release history.

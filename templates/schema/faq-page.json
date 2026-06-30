@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What problem does this product solve?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Answer in one or two direct sentences."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who is this product for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Describe the target user clearly."
+      }
+    }
+  ]
+}

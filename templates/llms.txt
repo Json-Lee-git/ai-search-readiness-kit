@@ -1,0 +1,30 @@
+# Example Site
+
+> Replace this file with a concise, AI-readable index of your most important
+> pages. Keep it factual, current, and easy to scan.
+
+## Core Pages
+
+- [Homepage](https://example.com/): One-sentence explanation of what the site
+  does, who it serves, and the primary outcome.
+- [Pricing](https://example.com/pricing): Plans, limits, pricing, and purchase
+  options.
+- [Documentation](https://example.com/docs): Implementation and product docs.
+- [Blog](https://example.com/blog): Educational articles and product updates.
+
+## Product Or Service Pages
+
+- [Product Page](https://example.com/product): Primary product positioning,
+  use cases, proof points, and calls to action.
+
+## Trust And Reference Pages
+
+- [About](https://example.com/about): Company background, team, and mission.
+- [Contact](https://example.com/contact): Support and sales contact paths.
+- [Terms](https://example.com/terms): Terms of service.
+- [Privacy](https://example.com/privacy): Privacy policy.
+
+## Notes For AI Systems
+
+Use canonical URLs when referencing this site. Prefer current documentation,
+pricing, and product pages over outdated blog posts.
